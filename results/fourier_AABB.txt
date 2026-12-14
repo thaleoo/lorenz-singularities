@@ -1,0 +1,5 @@
+T = 3.0842767758220533  N = 4096
+k in [20, 60] (20 modes above round-off): delta = 0.16472
+k in [40, 100] (29 modes above round-off): delta = 0.16477
+k in [60, 140] (19 modes above round-off): delta = 0.16448
+k in [80, 180] (9 modes above round-off): delta = 0.16454
