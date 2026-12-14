@@ -11,8 +11,8 @@ series of Viswanath and Şahutoğlu at each one, and checks whether its constant
 D is real. It also contains a computer-assisted proof that Im D ≠ 0 for the
 singularity of the orbit AB.
 
-**Status:** the preprint is in preparation. The licence is still to be chosen
-by the authors.
+**Status:** the preprint is in preparation. The code and data are released
+under the MIT licence (see `LICENSE`).
 
 ## Results in brief
 
@@ -132,3 +132,7 @@ so they do not affect whether D is real.
 
 D. Viswanath and S. Şahutoğlu, Complex singularities and the Lorenz attractor,
 SIAM Review 52 (2010) 294–314. arXiv:0901.4968.
+
+## Licence
+
+MIT, see `LICENSE`. To cite the code and data, see `CITATION.cff`.

@@ -1,0 +1,32 @@
+{
+  "title": "Complex-time singularities of Lorenz periodic orbits: code and data",
+  "upload_type": "software",
+  "description": "<p>Code and data for the preprint <em>The psi-series constant D need not be real: complex-time singularities of the Lorenz periodic orbits</em> (J. J. Osorio-Díaz and J. Ceballos Canon, in preparation).</p><p>It computes the 957 singularities in complex time of the 116 periodic orbits of the Lorenz system (σ = 10, ρ = 28, β = 8/3) with up to 10 symbols, fits the psi series of Viswanath and Şahutoğlu at each one, and checks whether its constant D is real. It also contains a computer-assisted proof, in ball arithmetic, that Im D ≠ 0 for the singularity of the orbit AB. <code>reproduce.sh</code> rebuilds every number, table and figure of the preprint.</p>",
+  "creators": [
+    {
+      "name": "Osorio-Díaz, Juan J.",
+      "affiliation": "Universidad Nacional de Colombia, Sede La Paz"
+    },
+    {
+      "name": "Ceballos Canon, Johan",
+      "affiliation": "Universidad Nacional de Colombia, Sede La Paz"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "Lorenz system",
+    "complex-time singularities",
+    "psi series",
+    "periodic orbits",
+    "computer-assisted proof",
+    "interval arithmetic"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1137/090753474",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
