@@ -4,10 +4,10 @@
 # to build GMP, MPFR and MPC.
 FROM mcr.microsoft.com/devcontainers/python:1-3.13-bookworm
 
-RUN apt-get update \
-    && export DEBIAN_FRONTEND=noninteractive \
-    && apt-get install -y --no-install-recommends build-essential m4 \
-    && rm -rf /var/lib/apt/lists/*
+# The base image already has gcc, make and m4. No apt-get here: the image's
+# Yarn package source can make apt-get update fail, and then Codespaces opens
+# a recovery container without Rust or the Python packages.
+RUN command -v cc && command -v make && command -v m4
 
 ENV RUSTUP_HOME=/usr/local/rustup \
     CARGO_HOME=/usr/local/cargo \
