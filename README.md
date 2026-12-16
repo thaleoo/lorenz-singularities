@@ -2,9 +2,9 @@
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/thaleoo/lorenz-singularities?quickstart=1)
 
-Code and data for the preprint *The psi-series constant D need not be real:
-complex-time singularities of the Lorenz periodic orbits* (J. J. Osorio-Díaz
-and J. Ceballos Canon, in preparation).
+Code and data for the preprint *A computer-assisted counterexample to the reality of the
+psi-series constant in the Lorenz system* (J. J. Osorio-Díaz and J. Ceballos,
+in preparation).
 It computes the singularities in complex time of the 116 periodic orbits of the
 Lorenz system (σ = 10, ρ = 28, β = 8/3) with up to 10 symbols, fits the psi
 series of Viswanath and Şahutoğlu at each one, and checks whether its constant
