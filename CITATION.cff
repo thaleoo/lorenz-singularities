@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
 version: "1.0"
 date-released: "2026-12-16"
+doi: "10.5281/zenodo.25265936"
 title: "Complex-time singularities of Lorenz periodic orbits: code and data"
 type: software
 license: MIT

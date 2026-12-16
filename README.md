@@ -1,10 +1,15 @@
 # Complex-time singularities of Lorenz periodic orbits: code and data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25265936.svg)](https://doi.org/10.5281/zenodo.25265936)
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/thaleoo/lorenz-singularities?quickstart=1)
 
 Code and data for the preprint *A computer-assisted counterexample to the reality of the
 psi-series constant in the Lorenz system* (J. J. Osorio-Díaz and J. Ceballos,
 in preparation).
+Version 1.0, the one used in the preprint, is archived on Zenodo as
+[10.5281/zenodo.25265937](https://doi.org/10.5281/zenodo.25265937); the DOI
+[10.5281/zenodo.25265936](https://doi.org/10.5281/zenodo.25265936) always
+points to the latest version.
 It computes the singularities in complex time of the 116 periodic orbits of the
 Lorenz system (σ = 10, ρ = 28, β = 8/3) with up to 10 symbols, fits the psi
 series of Viswanath and Şahutoğlu at each one, and checks whether its constant
