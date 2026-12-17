@@ -1,0 +1,18 @@
+{
+  "status": "F007R_V2_TECHNICAL_REPLAY_PASS_DEPOSIT_PENDING",
+  "upstream_commit": "724c98dc72b531e099ac853fd335910c32095965",
+  "upstream_files": 44,
+  "audit_files": 102,
+  "original_doi": "10.5281/zenodo.25265937",
+  "doi_archive_equivalence_verified": false,
+  "new_doi": null,
+  "scope": "selected AB and AABB singularities; not a nearest-singularity proof",
+  "catalogue_sha256": "762837ed3311bd48cad1e08ed77669093ef9d22df9631aac72216971418f3543",
+  "version": "2.0",
+  "frozen_cv_folds": true,
+  "full_final_replay_verified": true,
+  "author_approval": false,
+  "upstream_manifest_verified": true,
+  "validated_candidate_sha256": "b57b824ffdfd2db8f2822c966b17a24eb84dda11283c63f3914755f5ea073b92",
+  "final_replay_archive_sha256": "cc5be8a47dbafbe68b158c419e474d4430fe44af97da25e57446ba7f6c731eea"
+}

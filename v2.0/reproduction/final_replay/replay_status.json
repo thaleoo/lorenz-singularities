@@ -1,0 +1,10 @@
+{
+  "ab_first": "PASS",
+  "ab_second": "PASS",
+  "aabb_first": "PASS",
+  "aabb_second": "PASS",
+  "negative": "PASS",
+  "saved_enclosure_audit": "PASS",
+  "catalogue": "PASS",
+  "cv": "RECOMPUTED_FROZEN_FOLDS_COMPARE_FLOATING_POINT_METRICS"
+}

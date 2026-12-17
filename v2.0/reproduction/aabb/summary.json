@@ -1,0 +1,21 @@
+{
+  "commit": "724c98dc72b531e099ac853fd335910c32095965",
+  "catalogue_sha256": "762837ed3311bd48cad1e08ed77669093ef9d22df9631aac72216971418f3543",
+  "checks": {
+    "first/orbit_proof.py": "PASS",
+    "first/word_proof.py": "PASS",
+    "first/cont_proof.py": "PASS",
+    "first/match_proof.py": "PASS",
+    "second/orbit_proof.py": "PASS",
+    "second/word_proof.py": "PASS",
+    "second/cont_proof.py": "PASS",
+    "second/match_proof.py": "PASS"
+  },
+  "scope": "selected singularity, not nearest-singularity exclusion",
+  "overlap": [
+    true,
+    true,
+    true
+  ],
+  "status": "PASS_EXECUTION_NOT_FORMAL_CODE_REVIEW"
+}

@@ -1,0 +1,75 @@
+{
+  "status": "PASS_EXACT_LOW_ORDER_ONLY",
+  "sympy": "1.14.0",
+  "eigenbasis": "PASS",
+  "normalization_P1_P3": "PASS",
+  "D_derivative_resonant_order": "PASS",
+  "direct_ODE_coefficients": "PASS",
+  "orders": [
+    {
+      "m": 0,
+      "recurrence": "PASS",
+      "degrees": [
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "m": 1,
+      "recurrence": "PASS",
+      "degrees": [
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "m": 2,
+      "recurrence": "PASS",
+      "degrees": [
+        "2",
+        "2",
+        "2"
+      ]
+    },
+    {
+      "m": 3,
+      "recurrence": "PASS",
+      "degrees": [
+        "2",
+        "2",
+        "2"
+      ]
+    },
+    {
+      "m": 4,
+      "recurrence": "PASS",
+      "degrees": [
+        "3",
+        "3",
+        "3"
+      ]
+    },
+    {
+      "m": 5,
+      "recurrence": "PASS",
+      "degrees": [
+        "3",
+        "3",
+        "3"
+      ]
+    },
+    {
+      "m": 6,
+      "recurrence": "PASS",
+      "degrees": [
+        "4",
+        "4",
+        "4"
+      ]
+    }
+  ],
+  "P1": "-9880*I*u/81",
+  "P3": "I*D - 2736760*I*u**2/6561 - 96356411*I*u/6561"
+}

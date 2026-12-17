@@ -1,0 +1,10 @@
+{
+  "half_word": "AA",
+  "word": "AABB",
+  "upward_crossing_steps_first_half": [
+    214,
+    491
+  ],
+  "steps": 512,
+  "status": "PASS"
+}

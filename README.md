@@ -10,6 +10,13 @@ Version 1.0, the one used in the preprint, is archived on Zenodo as
 [10.5281/zenodo.25265937](https://doi.org/10.5281/zenodo.25265937); the DOI
 [10.5281/zenodo.25265936](https://doi.org/10.5281/zenodo.25265936) always
 points to the latest version.
+Version 2.0 adds, in the folder [`v2.0/`](v2.0/), the validated reproduction
+package assembled by J. Ceballos: interval certificates for the orbits AB and
+AABB, a negative control, independent checks, grouped cross-validation and
+SHA-256 manifests. Its own `v2.0/README.md` explains how to replay it
+(`python replay.py /path/to/new_directory`, run from inside `v2.0/`).
+The folder is kept exactly as assembled; `v2.0/upstream/` is a byte-identical
+copy of the version 1.0 code at commit `724c98d`.
 It computes the singularities in complex time of the 116 periodic orbits of the
 Lorenz system (σ = 10, ρ = 28, β = 8/3) with up to 10 symbols, fits the psi
 series of Viswanath and Şahutoğlu at each one, and checks whether its constant
@@ -46,6 +53,7 @@ under the MIT licence (see `LICENSE`).
 | `proof/` | Computer-assisted proof for AB (Python, python-flint). See `proof/README_proof.md`. |
 | `results/` | The data: `singularities_up_to_10_symbols.csv` (957 rows), `table_s1.csv`, and the output of each script. |
 | `figures/` | Figures 1 to 3 as PDF. |
+| `v2.0/` | Version 2.0 reproduction package (certificates for AB and AABB, replay scripts, logs, manifests). See `v2.0/README.md`. |
 | `docs/formalizacion_lean.md` | Notes, in Spanish, on formalizing the AB proof in Lean. |
 
 ## How to reproduce

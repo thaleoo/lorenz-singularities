@@ -1,0 +1,22 @@
+{
+  "status": "PASS_EXECUTION_NOT_FORMAL_CODE_REVIEW",
+  "source": "<LOCAL_RUN_ROOT>/source/github",
+  "started": "2026-12-17T15:54:34Z",
+  "checks": {
+    "original": "PASS",
+    "hardened": "PASS",
+    "alternate": "PASS",
+    "negative_matching": "PASS",
+    "upper_max": "PASS",
+    "overlap_diagnostic": "PASS"
+  },
+  "python": "3.12.10 (v3.12.10:0cc81280367, Apr  8 2025, 08:46:59) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "python_flint": "0.9.0",
+  "commit": "724c98dc72b531e099ac853fd335910c32095965",
+  "source_kind": "git checkout",
+  "matching_boxes_overlap": [
+    true,
+    true,
+    true
+  ]
+}

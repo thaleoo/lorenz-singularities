@@ -1,0 +1,7 @@
+{
+  "requested_doi": "10.5281/zenodo.25265937",
+  "verified_archive": false,
+  "zenodo_error": "<HTTPError 429: 'Too Many Requests'>",
+  "source": "GitHub checkout; NOT verified identical to DOI version",
+  "commit": "724c98dc72b531e099ac853fd335910c32095965"
+}

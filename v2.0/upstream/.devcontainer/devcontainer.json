@@ -1,0 +1,17 @@
+{
+  "name": "Lorenz singularities",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  // Compile the Rust code (and GMP, MPFR, MPC) once, when the codespace is created.
+  "postCreateCommand": "cd rust && cargo build --release --locked",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "rust-lang.rust-analyzer",
+        "ms-python.python"
+      ]
+    }
+  }
+}

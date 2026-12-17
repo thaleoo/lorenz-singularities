@@ -1,21 +1,30 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
-version: "1.0"
-date-released: "2026-12-16"
+version: "2.0"
+date-released: "2026-12-17"
 doi: "10.5281/zenodo.25265936"
-title: "Complex-time singularities of Lorenz periodic orbits: code and data"
+title: "Complex-time singularities of Lorenz periodic orbits: validated counterexamples and reproducibility package"
 type: software
 license: MIT
 repository-code: "https://github.com/thaleoo/lorenz-singularities"
 authors:
   - family-names: "Osorio-Díaz"
     given-names: "Juan J."
-    affiliation: "Universidad Nacional de Colombia, Sede de La Paz"
+    affiliation: "Universidad Nacional de Colombia, Sede de La Paz, La Paz, Cesar, Colombia"
+    orcid: "https://orcid.org/0009-0000-0240-7005"
   - family-names: "Ceballos"
     given-names: "Johan"
-    affiliation: "Universidad Nacional de Colombia, Sede de La Paz"
+    affiliation: "Universidad Nacional de Colombia, Sede de La Paz, La Paz, Cesar, Colombia"
+    orcid: "https://orcid.org/0000-0001-8039-8060"
 keywords:
   - Lorenz system
   - complex-time singularities
   - psi series
-  - computer-assisted proof
+  - periodic orbits
+  - nonlinear dynamical systems
+  - computer-assisted proofs
+  - validated numerics
+  - ball arithmetic
+  - Krawczyk operator
+  - analytic continuation
+  - reproducible research

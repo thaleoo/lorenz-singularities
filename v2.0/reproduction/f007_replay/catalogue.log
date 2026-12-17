@@ -1,0 +1,26 @@
+{
+  "rows": 957,
+  "groups": 116,
+  "counts_by_length": {
+    "2": 1,
+    "3": 1,
+    "4": 2,
+    "5": 3,
+    "6": 5,
+    "7": 9,
+    "8": 16,
+    "9": 28,
+    "10": 51
+  },
+  "min_ImD": "178.20176696624802597220292795",
+  "max_ImD": "648.22395828402740957546136577",
+  "min_ImD_over_absD": "0.00586596273553254872447861568225083843087626162804534064593871",
+  "min_Imt0": "0.14272048711676966312513366761",
+  "max_Imt0": "0.21947061456659761853388798992",
+  "max_fit_resid_log10": "-51.8",
+  "max_D_agreement_log10": "-31.7",
+  "pairs_below_exp_minus_10": 0,
+  "pairs_below_1e-10": 0,
+  "source_sha256": "762837ed3311bd48cad1e08ed77669093ef9d22df9631aac72216971418f3543"
+}
+CV models: 112 (no automatic model selection; compare fixed degrees and sensitivity)

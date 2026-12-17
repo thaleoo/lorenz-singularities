@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+version: "1.0"
+date-released: "2026-12-16"
+doi: "10.5281/zenodo.25265936"
+title: "Complex-time singularities of Lorenz periodic orbits: code and data"
+type: software
+license: MIT
+repository-code: "https://github.com/thaleoo/lorenz-singularities"
+authors:
+  - family-names: "Osorio-Díaz"
+    given-names: "Juan J."
+    affiliation: "Universidad Nacional de Colombia, Sede de La Paz"
+  - family-names: "Ceballos"
+    given-names: "Johan"
+    affiliation: "Universidad Nacional de Colombia, Sede de La Paz"
+keywords:
+  - Lorenz system
+  - complex-time singularities
+  - psi series
+  - computer-assisted proof

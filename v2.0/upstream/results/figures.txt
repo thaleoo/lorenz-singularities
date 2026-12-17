@@ -1,0 +1,10 @@
+singularities 957  orbits 116
+Im D range 178.2 .. 648.2, min Im D/|D| 0.0059
+mean layer deg 3: rms dz 1.80e-03
+mean layer deg 5: rms dz 1.80e-03
+mean layer deg 7: rms dz 1.80e-03
+mean layer deg 9: rms dz 1.80e-03
+corr(deviation of Re C from curve in Im t0, dz) = 0.996
+corr(deviation of Im C from curve in Im t0, dz) = 0.971
+corr(deviation of Re D from curve in Im t0, dz) = 0.932
+corr(deviation of Im D from curve in Im t0, dz) = -0.998
