@@ -1,0 +1,61 @@
+--- a/rust/src/main.rs
++++ b/rust/src/main.rs
+@@ -606,11 +606,58 @@
+     }
+ }
+ 
++/// Like `batch`, but prints everything the T06 tables need: one ORBIT line
++/// (initial condition on z = 27, period, Newton residual, precision) and, for
++/// each singularity, both psi fits (target distances 1e-5 and 1e-7).
++fn run_full(args: &[String]) {
++    let bits: u32 = arg(args, 2, "bits");
++    let rmax: f64 = arg(args, 3, "rmax");
++    let word: String = arg(args, 4, "word");
++    let guess = [arg(args, 5, "x0"), arg(args, 6, "y0"), arg(args, 7, "T")];
++    let ctx = Ctx::new(bits);
++    let Some(o) = compute_orbit(&ctx, guess, rmax) else {
++        eprintln!("{word}: Newton did not converge");
++        return;
++    };
++    println!("ORBIT,{word},{},{bits},{},{},{},{:.3e},{}", o.word, fs(&o.g[0], 40), fs(&o.g[1], 40), fs(&o.g[2], 40), o.res, o.cands.len());
++    let mut seen: Vec<Complex> = vec![];
++    let mut k = 0;
++    for (ts, r, st) in o.cands.iter() {
++        let (t0, snaps) = continue_to(&ctx, ts, *r, st);
++        if seen.iter().any(|q| ln_abs(&Complex::with_val(bits, q - &t0)) < -10.0) {
++            println!("DUP,{word},{},{r}", fs(ts, 20));
++            continue;
++        }
++        seen.push(t0.clone());
++        let fits: Vec<_> = [-5.0, -7.0]
++            .iter()
++            .filter_map(|&target| nearest_snap(&snaps, target).map(|sn| (sn.lt, fit_psi(&ctx, sn, &t0, None))))
++            .collect();
++        if fits.len() < 2 {
++            println!("NOFIT,{word},{},{r}", fs(ts, 20));
++            continue;
++        }
++        let s0 = section_state(&ctx, &o.g[0], &o.g[1]);
++        let (lt1, (t0a, ca, da, rna, sga)) = &fits[0];
++        let (lt2, (t0b, cb, db, rnb, sgb)) = &fits[1];
++        let sr = flow(&ctx, &s0, &[], t0a.real(), taylor_order(bits)).0;
++        let rel = |a: &Complex, b: &Complex| ln_abs(&Complex::with_val(bits, a - b)) / LN_10 - ln_abs(a) / LN_10;
++        println!("SING,{word},{k},{},{r},{sga},{lt1:.3},{rna:.1},{},{},{},{},{},{},{sgb},{lt2:.3},{rnb:.1},{},{},{},{},{},{},{:.1},{:.1},{:.1},{},{},{}",
++            fs(ts, 30),
++            fs(t0a.real(), 35), fs(t0a.imag(), 35), fs(ca.real(), 35), fs(ca.imag(), 35), fs(da.real(), 35), fs(da.imag(), 35),
++            fs(t0b.real(), 35), fs(t0b.imag(), 35), fs(cb.real(), 35), fs(cb.imag(), 35), fs(db.real(), 35), fs(db.imag(), 35),
++            rel(t0a, t0b), rel(ca, cb), rel(da, db),
++            fs(sr[0].real(), 25), fs(sr[1].real(), 25), fs(sr[2].real(), 25));
++        k += 1;
++    }
++}
++
+ fn main() {
+     let args: Vec<String> = std::env::args().collect();
+     match args.get(1).map(|s| s.as_str()) {
+         Some("check") => check_table(&Ctx::new(256)),
+         Some("batch") => run_batch(&args),
++        Some("full") => run_full(&args),
+         Some("sample") => run_sample(&args),
+         Some("orbit") => run_orbit(&args),
+         Some("conv") => run_conv(&args),

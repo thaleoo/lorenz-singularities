@@ -1,0 +1,14 @@
+{
+ "orbits": 116,
+ "singularities": 957,
+ "dropped_candidates": 0,
+ "max_newton_residual": 1.127e-52,
+ "max_fit1_resid_log10": -51.8,
+ "max_fit2_resid_log10": -49.8,
+ "max_log10_reldiff_D": -31.7,
+ "max_log10_reldiff_t0": -57.1,
+ "min_Im_D": "178.2017669662480259722029279540857",
+ "max_Im_D": "648.2239582840274095754613657702897",
+ "differences_vs_published_csv": [],
+ "n_differences": 0
+}

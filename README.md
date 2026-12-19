@@ -53,6 +53,7 @@ under the MIT licence (see `LICENSE`).
 | `proof/` | Computer-assisted proof for AB (Python, python-flint). See `proof/README_proof.md`. |
 | `results/` | The data: `singularities_up_to_10_symbols.csv` (957 rows), `table_s1.csv`, and the output of each script. |
 | `figures/` | Figures 1 to 3 as PDF. |
+| `supplementary/` | Supplementary tables: orbit catalogue (116 orbits), full Table S1 (957 singularities, both fits) and the orbit-by-orbit comparison with the Barrio–Dena–Tucker database. See `supplementary/README.md`. |
 | `v2.0/` | Version 2.0 reproduction package (certificates for AB and AABB, replay scripts, logs, manifests). See `v2.0/README.md`. |
 | `docs/formalizacion_lean.md` | Notes, in Spanish, on formalizing the AB proof in Lean. |
 
